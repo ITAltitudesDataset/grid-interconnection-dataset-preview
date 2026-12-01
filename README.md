@@ -358,3 +358,8 @@ Explore the free 50-row preview, review the documentation, and choose the format
 ---
 
 *Curated by IT Altitudes Inc. | 2026 Edition | Static Historical Reference Dataset*
+
+
+## Jupyter Notebook Preview Walkthrough
+
+Explore the dataset with a reproducible Python notebook: [Grid_Interconnection_Preview_Exploration.ipynb](Grid_Interconnection_Preview_Exploration.ipynb). The notebook uses only the public 50-row preview and includes dataset-specific exploratory analysis and limitations.
