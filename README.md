@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/it-altitudes-portfolio-banner.svg" alt="IT Altitudes Inc. — Research-ready reference datasets" width="100%" />
+</p>
+
 
 # U.S. Grid Interconnection Dataset 2026 | Free 50-Row Preview
 
